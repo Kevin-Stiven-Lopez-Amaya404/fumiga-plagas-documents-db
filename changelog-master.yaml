@@ -2,3 +2,4 @@
 databaseChangeLog:
   - include: { file: documents/001-schema.sql, relativeToChangelogFile: true }
   - include: { file: documents/002-settings-base.sql, relativeToChangelogFile: true }
+  - include: { file: documents/003-expiry-notice.sql, relativeToChangelogFile: true }
