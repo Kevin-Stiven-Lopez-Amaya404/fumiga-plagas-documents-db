@@ -1,0 +1,4 @@
+# Migraciones del esquema "documents" (dueno: fumiga-plagas-documents-service, ADR-004).
+databaseChangeLog:
+  - include: { file: documents/001-schema.sql, relativeToChangelogFile: true }
+  - include: { file: documents/002-settings-base.sql, relativeToChangelogFile: true }
